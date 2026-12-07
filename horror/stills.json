@@ -7,5 +7,18 @@
   42,
   7
  ],
- "episodes": {}
+ "episodes": {
+  "h25-wall": {
+   "seeds": [
+    11,
+    42
+   ],
+   "shots": {
+    "listen": "a dark bedroom wall with old cracked wallpaper, a young man in a dark hoodie pressing his ear to the wall, side profile facing right, a red digital clock glowing on the nightstand, cold moonlight from the left, {S}",
+    "knock": "close-up of a hand knuckle touching cracked wallpaper in the dark, three faint dust puffs from the wall, shallow depth of field, {S}",
+    "frozen": "a young man in a dark hoodie frozen in a dark bedroom, eyes wide, seen from the front, a dark doorway behind him out of focus, {S}",
+    "reveal": "{C}, standing right behind a young man's shoulder in a dark bedroom, face half lit by red rim light, the young man not turning around, {S}"
+   }
+  }
+ }
 }
