@@ -1,0 +1,11 @@
+{
+ "_note": "Edit and push: the 'Horror stills' workflow renders every shot of every episode that has no images yet into public/horror/<episode>/stills/<shot>_<seed>.png. {C} = CHARACTER, {S} = STYLE from horror/CHARACTER.md. New episodes go under 'episodes' (old ones already have their images in the private repo).",
+ "character": "a tall hooded figure in a long black cloak, the hood deep and pointed, a pale grey-white face with sunken cheeks, thin dark lips, long black hair strands falling over the face, two intensely glowing red eyes, a thin red rim light along the edge of the hood",
+ "style": "dark anime horror illustration, black and deep crimson palette, low-key lighting, deep shadows, thin fog, film grain, cinematic, highly detailed, clean surfaces",
+ "seeds": [
+  11,
+  42,
+  7
+ ],
+ "episodes": {}
+}

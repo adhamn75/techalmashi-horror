@@ -1,0 +1,29 @@
+name: Horror stills (free open model)
+# Public repo = GitHub-hosted runners are free and unlimited. Runs by itself whenever horror/stills.json changes
+# (or by hand). It only renders images from text prompts; there are no secrets and no tokens in this repository.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "only this episode id (empty = all missing)", required: false, default: ""}
+  push:
+    paths: ["horror/stills.json"]
+permissions: {contents: write}
+concurrency: {group: stills, cancel-in-progress: false}
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip -q install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip -q install diffusers transformers accelerate huggingface_hub pillow
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: hf-lcm-dreamshaper-v7}
+      - run: python scripts/gen_stills.py "${{ inputs.episode }}"
+      - run: |
+          git config user.name horror-bot; git config user.email horror-bot@users.noreply.github.com
+          git add public
+          git diff --cached --quiet || git commit -m "Horror stills"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done
