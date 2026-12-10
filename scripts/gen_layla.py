@@ -17,7 +17,7 @@ try:
     pipe = StableDiffusionXLPipeline.from_pretrained(cfg["model"], torch_dtype=torch.float32, use_safetensors=True)
     pipe.scheduler = EulerAncestralDiscreteScheduler.from_config(pipe.scheduler.config)
     pipe.vae.enable_tiling()
-    pipe.enable_attention_slicing()
+    getattr(pipe, "enable_attention_slicing", lambda: None)()
     for i in todo:
         t = time.time()
         g = torch.Generator("cpu").manual_seed(1000 + int(ep) * 10 + i)
