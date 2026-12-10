@@ -1,0 +1,40 @@
+{
+ "_note": "دفتر الجارة scenes: 6 per episode, 768x1344, Animagine XL 4.0, same settings as the old Colab notebook (28 steps, cfg 6, seed 1000+EP*10+i). Add an episode and push: the workflow renders what is missing into public/layla/epN/.",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "style": "masterpiece, high score, great score, absurdres, anime horror illustration, dark moody atmosphere, cinematic lighting, deep blue shadows, faint warm yellow window light, film grain, vertical composition, sfx-free",
+ "neg": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, jpeg artifacts, signature, watermark, username, blurry, nsfw, gore, blood, cute, chibi",
+ "episodes": {
+  "16": [
+   "an old brown notebook with a broken lock lying open on a desk at night, faint handwriting on the page, desk lamp glow",
+   "a gloomy school classroom, a female teacher at the front reading an attendance list, students at wooden desks, grey afternoon light",
+   "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, sitting at a school desk, the chair beside her is empty, classmates turned around staring at the empty chair, unsettling",
+   "close-up of a girl's trembling hands opening an old brown notebook with a broken lock on a school desk, yellow jacket sleeves",
+   "close-up of a notebook page with fresh unfamiliar handwriting, the ink still wet, dark moody light",
+   "under a school desk, a pale cold hand holding a girl's hand, yellow jacket sleeve, deep shadows, eerie"
+  ],
+  "17": [
+   "an old brown notebook with a broken lock lying open on a girl's bed at night, faint handwriting, blue moonlight",
+   "a 6 year old boy in pajamas proudly holding up a crayon drawing in a dim living room, warm lamp",
+   "close-up of a child's crayon drawing of a family of four, a tall thin faceless woman drawn standing behind the girl, creepy",
+   "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, kneeling beside her little brother, worried face, looking at his drawing, dim living room",
+   "a 6 year old boy pointing past the viewer with a blank stare, dark living room, eerie",
+   "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, turning around slowly in a dark empty hallway, nobody there, an empty side table, fear"
+  ],
+  "18": [
+   "an old brown notebook open on a nightstand in a dark bedroom, moonlight on the page",
+   "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, waking up in bed in a dark bedroom, a bedside clock showing three o'clock, blue night",
+   "a dark long-haired silhouette leaning over a sleeping girl's bed in a dark bedroom, face hidden, terrifying",
+   "close-up of 1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, lying in bed with eyes squeezed shut, sweat, fear, dark blue light",
+   "extreme close-up of pale lips whispering near a girl's ear, strands of long black hair, darkness",
+   "morning light in a bedroom, an old brown notebook open on a bed with a new handwritten line"
+  ],
+  "19": [
+   "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, tearing the last page out of an old brown notebook in her bedroom at night, angry and scared",
+   "a torn paper page flying in heavy rain from a high apartment window at night, city lights below",
+   "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, sleeping peacefully in bed, soft blue night light, calm",
+   "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, sitting up in bed in the morning, looking toward a rainy bedroom window, uneasy",
+   "a torn notebook page stuck to a window glass from the outside, finger marks smeared around it on the wet glass, morning",
+   "close-up of a torn notebook page pressed on wet window glass, handwriting on it, raindrops, dark"
+  ]
+ }
+}
