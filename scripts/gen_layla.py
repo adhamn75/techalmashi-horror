@@ -16,7 +16,7 @@ try:
     torch.set_num_threads(os.cpu_count() or 4)
     pipe = StableDiffusionXLPipeline.from_pretrained(cfg["model"], torch_dtype=torch.float32, use_safetensors=True)
     pipe.scheduler = EulerAncestralDiscreteScheduler.from_config(pipe.scheduler.config)
-    pipe.enable_vae_tiling()
+    pipe.vae.enable_tiling()
     pipe.enable_attention_slicing()
     for i in todo:
         t = time.time()

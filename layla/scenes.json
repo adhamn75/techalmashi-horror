@@ -1,5 +1,5 @@
 {
- "_note": "دفتر الجارة scenes: 6 per episode, 768x1344, Animagine XL 4.0, same settings as the old Colab notebook (28 steps, cfg 6, seed 1000+EP*10+i). Add an episode (or edit this note) and push: the workflow renders what is missing into public/layla/epN/.",
+ "_note": "دفتر الجارة scenes: 6 per episode, 768x1344, Animagine XL 4.0, same settings as the old Colab notebook (28 steps, cfg 6, seed 1000+EP*10+i). Add an episode (or edit this note) and push it: the workflow renders what is missing into public/layla/epN/.",
  "model": "cagliostrolab/animagine-xl-4.0",
  "style": "masterpiece, high score, great score, absurdres, anime horror illustration, dark moody atmosphere, cinematic lighting, deep blue shadows, faint warm yellow window light, film grain, vertical composition, sfx-free",
  "neg": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, jpeg artifacts, signature, watermark, username, blurry, nsfw, gore, blood, cute, chibi",
