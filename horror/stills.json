@@ -19,6 +19,62 @@
     "frozen": "a young man in a dark hoodie frozen in a dark bedroom, eyes wide, seen from the front, a dark doorway behind him out of focus, {S}",
     "reveal": "{C}, standing right behind a young man's shoulder in a dark bedroom, face half lit by red rim light, the young man not turning around, {S}"
    }
+  },
+  "daftar16": {
+   "seeds": [
+    11,
+    42
+   ],
+   "shots": {
+    "s1": "close-up of an old brown notebook open on a school desk, one fresh handwritten ink line on the page, a child's hand in a yellow sleeve beside it, gloomy classroom, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s2": "a female teacher holding an attendance sheet at the front of a dim classroom, rows of students seen from behind as dark silhouettes, grey rainy window light, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s3": "an empty wooden school desk and chair in a classroom, next to a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket sitting and staring at it, other students turned around looking, eerie silence, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s4": "a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket sitting at a school desk opening a brown notebook with trembling hands, scared face, dim classroom, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s5": "extreme close-up of a notebook page where dark ink letters are forming by themselves, unknown handwriting, shadows, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s6": "under a school desk, a pale cold thin hand holding a child's hand in a yellow sleeve, dark, horror, shallow depth of field, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition"
+   }
+  },
+  "daftar17": {
+   "seeds": [
+    11,
+    42
+   ],
+   "shots": {
+    "s1": "close-up of an old brown notebook open on a bed at night, a fresh handwritten ink line, dim lamp light, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s2": "a little boy about six years old proudly showing a crayon drawing to a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket in a dim living room at night, lamp light, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s3": "close-up of a child's crayon drawing on paper of a family of four stick figures, and behind the girl figure a very tall black faceless figure drawn in crayon, creepy, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s4": "a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket holding a crayon drawing and looking at it with a worried frown, dim living room, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s5": "a little boy pointing over the shoulder of a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket, his eyes wide, dark hallway behind her, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s6": "a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket slowly turning around to look at an empty dark hallway, an empty desk with no notebook, cold blue light, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition"
+   }
+  },
+  "daftar18": {
+   "seeds": [
+    11,
+    42
+   ],
+   "shots": {
+    "s1": "close-up of an old brown notebook open on a nightstand, a handwritten ink line lit by moonlight, a red digital clock nearby, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s2": "a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket lying in bed at night just waking up, a red digital alarm clock glowing 3:00 on the nightstand, dark bedroom, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s3": "a dark shapeless silhouette with long black hair hanging down leaning over a child's bed in a dark bedroom, moonlight from the window, horror, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s4": "close-up of the face of a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket in bed with her eyes squeezed shut, blanket pulled up to her nose, fear, dark, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s5": "extreme close-up of a child's ear on a pillow and a dark shadowy face with thin pale lips very close to it, whispering, horror, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s6": "pale morning light on a child's bed, an old brown notebook lying open on the pillow with a new handwritten ink line, quiet and eerie, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition"
+   }
+  },
+  "daftar19": {
+   "seeds": [
+    11,
+    42
+   ],
+   "shots": {
+    "s1": "a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket tearing a page out of an old brown notebook in a dark bedroom, angry and scared, dim lamp, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s2": "a child's hand in a yellow sleeve dropping a torn notebook page out of a high apartment window, rainy night city lights far below, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s3": "a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket asleep peacefully in bed for the first time, soft dim light, calm dark bedroom, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s4": "a 12 year old girl with a short black bob haircut, brown eyes, wearing a bright yellow jacket standing in front of a rain-streaked bedroom window in grey morning light, about to look closer, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s5": "a torn handwritten notebook page stuck flat to the outside of a window glass, high above a city, muddy fingerprints on the glass around it, rain drops, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition",
+    "s6": "close-up of a wet torn notebook page with dark ink handwriting pressed against window glass, rain drops, cold light, dark anime horror illustration, deep blue shadows, faint warm yellow light, film grain, cinematic, highly detailed, vertical composition"
+   }
   }
  }
 }
