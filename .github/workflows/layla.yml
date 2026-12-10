@@ -45,7 +45,7 @@ jobs:
         if: matrix.ep != 'none'
         with: {path: ~/.cache/huggingface, key: hf-animagine-xl-4.0}
       - if: matrix.ep != 'none'
-        run: python scripts/gen_layla.py ${{ matrix.ep }} ${{ matrix.part }} 3
+        run: df -h / && free -g && python -u scripts/gen_layla.py ${{ matrix.ep }} ${{ matrix.part }} 3
       - if: always() && matrix.ep != 'none'
         run: |
           git config user.name horror-bot; git config user.email horror-bot@users.noreply.github.com
