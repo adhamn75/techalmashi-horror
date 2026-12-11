@@ -1,16 +1,12 @@
 # Style targets per niche (auto, medians of analysed top Shorts)
 Read by Claude before building an episode (editing-style-builder skill). Numbers to aim at, not to copy.
 
-## excel — 0 videos analysed (2 downloads refused)
-- top 12 Shorts found: median length 37.0 s
-  - 5,185 views · 75 s · لعبة Pac-Man، ولكن داخل برنامج Excel؟!
-  - 1,499 views · 17 s · The Plucky Underdog | Excel Esports LoL Shorts
-  - 850 views · 16 s · You so. F***kin. Precious. When you. Smite. | Excel Esports LoL Shorts
-  - 503 views · 61 s · ChatGPT with Excel | Excel Tips & Tricks | Excel Shorts
-  - 464 views · 38 s · Formatting Table with Shortcut In Excel | Excel Tips & Tricks | Excel Shorts
-  - 437 views · 36 s · EXCEL VBA GAME CREATOR - MEMORY TEST
-  - 347 views · 31 s · Switch between sheets quickly in excel | Excel Tips & Tricks | Excel Shorts
-  - 334 views · 34 s · Data Transpose Trick in Excel | Excel Shorts | Excel Tips & Tricks
+## excel — 0 videos analysed (4 downloads refused)
+- top 4 Shorts found: median length 50.0 s
+  - 82 views · 70 s · I Built the Classic SNAKE GAME in Excel Using VBA! (Free Code Included) 🐍
+  - 0 views · 20 s · Excel Obstacle Course Level 1 14.08 (Former World Record)
+  - 0 views · 75 s · Excel obstacle course level 4 new record!
+  - 0 views · 30 s · sudoku game in Excel | Excel Game
 - editing not measured yet (needs a video file)
 
 ## family — 0 videos analysed (2 downloads refused)
