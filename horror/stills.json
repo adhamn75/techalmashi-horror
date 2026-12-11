@@ -87,7 +87,14 @@
     "face_34": "head and shoulders portrait of a 12-year-old girl, short straight black bob haircut ending at the jaw, dark brown eyes, light olive skin, small calm face, bright yellow zip-up jacket over a plain grey t-shirt, dark blue jeans, white sneakers, ordinary everyday look, face turned 45 degrees to the left, three-quarter view, neutral expression, plain flat matte mid-grey studio background, soft even studio lighting, anime illustration, clean lines, detailed, no text",
     "front_full": "full body of a 12-year-old girl, short straight black bob haircut ending at the jaw, dark brown eyes, light olive skin, small calm face, bright yellow zip-up jacket over a plain grey t-shirt, dark blue jeans, white sneakers, ordinary everyday look, seen from the front, head to feet, standing straight, arms relaxed at the sides, small figure centred with space around it, plain flat matte mid-grey studio background, soft even studio lighting, anime illustration, clean lines, detailed, no text",
     "back_full": "full body of a 12-year-old girl, short straight black bob haircut ending at the jaw, dark brown eyes, light olive skin, small calm face, bright yellow zip-up jacket over a plain grey t-shirt, dark blue jeans, white sneakers, ordinary everyday look, seen from behind, back view, head to feet, standing straight, arms relaxed at the sides, small figure centred with space around it, plain flat matte mid-grey studio background, soft even studio lighting, anime illustration, clean lines, detailed, no text"
-   }
+   },
+   "pick": {
+    "face_front": 11,
+    "face_34": 11,
+    "front_full": 42,
+    "back_full": 42
+   },
+   "chin_y": 0.23
   }
  }
 }
