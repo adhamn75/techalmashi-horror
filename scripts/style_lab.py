@@ -114,6 +114,15 @@ for rw in rows + [{"t": DUR, "scale": 1.0}]:
                               "kind": "punch-in" if total > 1 else "zoom-out",
                               "ease": "snap" if len(run_s) <= 3 else "ease/slow push"})
         run_s, run_t = [], None
+# slow drift per shot (Ken-Burns pushes too gentle for the zoom detector): total scale change across each shot
+drift = []
+soft = [0.0] + cut_sets["0.2"] + [DUR]
+for a, b_ in zip(soft, soft[1:]):
+    sc = [r_["scale"] for r_ in rows if a + 0.5 < r_["t"] < b_ - 0.5 and abs(r_["scale"] - 1) < 0.05]
+    if len(sc) >= 5:
+        tot = float(np.prod(sc))
+        drift.append({"start": round(a, 2), "seconds": round(b_ - a, 2), "scale_change_pct": round((tot - 1) * 100, 1),
+                      "pct_per_s": round((tot - 1) * 100 / max(0.1, b_ - a), 2)})
 shake = [r_ for r_ in rows if abs(r_["dx"]) + abs(r_["dy"]) > 6 and abs(r_["scale"] - 1) < 0.01]
 
 def m(key):
@@ -174,7 +183,9 @@ A = {
              "first_cut_s": CUTS[0] if CUTS else None, "cuts_on_a_word_pct": round(100 * on_word / max(1, len(CUTS))),
              "by_threshold": {k: len(v) for k, v in cut_sets.items()}},
     "camera": {"zooms": zooms, "zooms_per_10s": round(len(zooms) / DUR * 10, 2),
-               "shake_frames_pct": round(100 * len(shake) / max(1, len(rows)), 1)},
+               "shake_frames_pct": round(100 * len(shake) / max(1, len(rows)), 1),
+               "per_shot_drift": drift,
+               "median_drift_pct_per_s": round(float(np.median([abs(x["pct_per_s"]) for x in drift])), 2) if drift else None},
     "look": {"luma_0_255": m("luma"), "contrast_std": m("contrast"), "saturation_0_255": m("sat"),
              "warmth_R_minus_B": m("warmth"), "vignette_corner_to_centre": m("vignette"),
              "flashes": [r_["t"] for r_ in rows if r_["flash"]]},
@@ -192,12 +203,13 @@ Source: {SRC}  ·  channel: {meta_src.get('channel', '?')}  ·  analysed {DUR:.1
 ## Cuts and pacing
 - {c['count']} cuts, {c['per_10s']} per 10 s · average shot {c['avg_shot_s']} s (median {c['median_shot_s']}, {c['shortest_s']}–{c['longest_s']} s)
 - first cut at {c['first_cut_s']} s · {c['cuts_on_a_word_pct']}% of cuts land on a spoken word
-- cuts by detector threshold 0.2/0.3/0.4: {c['by_threshold']}
+- cuts by detector threshold 0.2/0.3/0.4: {c['by_threshold']} (many at 0.2 but few at 0.4 = soft dissolves rather than hard cuts)
 
 ## Camera
 - {len(zooms)} zoom moves ({A['camera']['zooms_per_10s']} per 10 s): """ + "; ".join(
     f"{z['start']}s {z['kind']} {z['total_scale_pct']}% in {z['seconds']}s ({z['ease']})" for z in zooms[:15]) + f"""
 - shake in {A['camera']['shake_frames_pct']}% of sampled frames
+- slow push/pull inside shots: median {A['camera']['median_drift_pct_per_s']}% scale per second (""" + "; ".join(f"{d['start']}s {d['scale_change_pct']}%" for d in drift[:12]) + """)
 
 ## Look (frame averages, p10–p90)
 - brightness {L['luma_0_255']['mean']} ({L['luma_0_255']['p10']}–{L['luma_0_255']['p90']}) · contrast {L['contrast_std']['mean']}
