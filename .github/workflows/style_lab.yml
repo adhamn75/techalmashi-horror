@@ -29,6 +29,9 @@ jobs:
         run: |
           if [ -n "$URL" ]; then python scripts/style_hunt.py --url "$URL" "${NICHE:-misc}"
           else python scripts/style_hunt.py $NICHE; fi
+      - name: Gap hunt (ideas nobody made in Arabic yet)
+        if: always() && inputs.url == ''
+        run: python scripts/gap_hunt.py || true
       - if: always()
         run: |
           git config user.name style-bot; git config user.email style-bot@users.noreply.github.com

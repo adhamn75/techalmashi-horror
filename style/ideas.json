@@ -1,0 +1,21 @@
+{
+  "_how": "Gap hunt: every Monday scripts/gap_hunt.py searches YouTube for each idea in Arabic and English and writes style/GAPS.md. Demand = how much the English side gets; gap = how little the Arabic side has. High demand + small Arabic supply = we can be first. Add ideas here (one line each, ar/en search words).",
+  "ideas": [
+    {"series": "horror", "id": "family-group-dead", "idea": "Dead grandfather 'typing…' in the family WhatsApp group", "ar": "قصة رعب رسالة واتساب من شخص ميت", "en": "horror short message from dead relative group chat"},
+    {"series": "horror", "id": "ai-erase-photo", "idea": "Phone 'erase' tool: the erased stranger comes back closer in every photo", "ar": "قصة رعب صورة التلفون شخص غريب", "en": "horror short stranger keeps appearing in my photos"},
+    {"series": "horror", "id": "delivery-inside", "idea": "Delivery app: the driver 'arrived', the dot is inside the house", "ar": "قصة رعب تطبيق توصيل", "en": "horror short delivery app driver inside house"},
+    {"series": "horror", "id": "parking-sensor", "idea": "Car parking sensor beeps faster, nothing behind", "ar": "قصة رعب حساس السيارة", "en": "horror short parking sensor nothing behind car"},
+    {"series": "horror", "id": "smart-speaker", "idea": "Smart speaker answers a question nobody asked: 'he is behind you'", "ar": "قصة رعب المساعد الذكي في البيت", "en": "horror short smart speaker alexa creepy"},
+    {"series": "horror", "id": "under-bed-breathing", "idea": "Someone breathing under my bed (h27, promised)", "ar": "قصة رعب تحت السرير", "en": "horror short breathing under my bed"},
+    {"series": "family", "id": "ai-companion", "idea": "AI 'best friend' app tells the child to keep secrets from parents", "ar": "خطر تطبيقات صديق الذكاء الاصطناعي على الأطفال", "en": "AI companion app danger kids parents"},
+    {"series": "family", "id": "child-voice-clone", "idea": "Scammers call parents with the child's cloned voice", "ar": "احتيال تقليد صوت الابن بالذكاء الاصطناعي", "en": "AI voice clone child scam call parents"},
+    {"series": "family", "id": "trust-trade", "idea": "Game 'trust trade': you give first, he vanishes", "ar": "احتيال تبادل العناصر في الألعاب", "en": "trust trade scam roblox kids"},
+    {"series": "family", "id": "easy-money-mule", "idea": "'Easy money': receive money in your account and pass it on", "ar": "احتيال المال السهل الأطفال حساب", "en": "money mule scam teens easy money"},
+    {"series": "family", "id": "smartwatch-location", "idea": "Kid's smartwatch shares location with anyone", "ar": "خطر الساعة الذكية للأطفال الموقع", "en": "kids smartwatch location privacy danger"},
+    {"series": "excel", "id": "qr-code", "idea": "A real, scannable QR code drawn in cells (ep20, promised)", "ar": "رمز QR في الاكسل", "en": "QR code generator excel formulas"},
+    {"series": "excel", "id": "memory-cards", "idea": "Memory card-matching game in cells", "ar": "لعبة الذاكرة في الاكسل", "en": "excel vba memory card game"},
+    {"series": "excel", "id": "piano-roll", "idea": "Falling-notes piano game, Excel plays the notes", "ar": "بيانو في الاكسل", "en": "excel piano game vba music"},
+    {"series": "excel", "id": "aquarium", "idea": "Living aquarium: fish swim in cells, you feed them", "ar": "حوض سمك في الاكسل", "en": "excel animation fish aquarium vba"},
+    {"series": "excel", "id": "colour-cube", "idea": "3D colour cube that solves itself with formulas", "ar": "مكعب روبيك في الاكسل", "en": "rubiks cube solver excel"}
+  ]
+}
