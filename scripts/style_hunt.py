@@ -48,7 +48,8 @@ else:
         for q in queries:
             for e in search(q):
                 d = e.get("duration") or 0
-                if e.get("id") and 8 <= d <= 75 and e["id"] not in DONE:
+                own = any(x.lower() in (e.get("channel") or "").lower() for x in CFG.get("skip_channels", []))
+                if e.get("id") and 8 <= d <= 75 and e["id"] not in DONE and not own:
                     pool[e["id"]] = e
         ranked = sorted(pool.values(), key=lambda e: e.get("view_count") or 0, reverse=True)
         # search results (titles, views, lengths) are kept even when YouTube refuses the download

@@ -3,9 +3,30 @@
   "per_run": 2,
   "max_seconds": 75,
   "niches": {
-    "excel": ["excel game shorts", "لعبة في الاكسل", "excel vba game", "excel trick shorts"],
-    "family": ["حماية الاطفال على الانترنت", "online safety for kids parents shorts", "scam awareness shorts"],
-    "horror": ["قصص رعب قصيرة shorts", "horror story shorts animation", "scary story shorts"],
-    "stickman": ["stickman story shorts", "stickman animation shorts"]
-  }
+    "excel": [
+      "excel game shorts",
+      "لعبة في الاكسل",
+      "excel vba game"
+    ],
+    "family": [
+      "حماية الاطفال على الانترنت",
+      "online safety for kids parents shorts",
+      "scam awareness shorts"
+    ],
+    "horror": [
+      "قصص رعب قصيرة shorts",
+      "horror story shorts animation",
+      "scary story shorts"
+    ],
+    "stickman": [
+      "stickman story shorts",
+      "stickman animation shorts"
+    ]
+  },
+  "skip_channels": [
+    "tech3almashi",
+    "تك عالماشي",
+    "Horror shorts",
+    "Horrorshorts"
+  ]
 }
