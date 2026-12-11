@@ -14,5 +14,12 @@
   "face_34": "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, portrait, head and shoulders, three-quarter view, face turned to the side, looking away, plain flat matte mid-grey studio background, soft even studio lighting, neutral expression, simple background, character reference",
   "front_full": "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, full body, standing, from front, arms at sides, dark blue jeans, white sneakers, plain flat matte mid-grey studio background, soft even studio lighting, neutral expression, simple background, character reference",
   "back_full": "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, full body, standing, from behind, back view, arms at sides, dark blue jeans, white sneakers, plain flat matte mid-grey studio background, soft even studio lighting, neutral expression, simple background, character reference"
- }
+ },
+ "pick": {
+  "face_front": 42,
+  "face_34": 11,
+  "front_full": 11,
+  "back_full": 11
+ },
+ "chin_y": 0.19
 }
