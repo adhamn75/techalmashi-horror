@@ -1,0 +1,11 @@
+{
+  "_about": "Style hunt: every Monday the Style lab workflow searches YouTube for each niche, takes the most-viewed Shorts it has not analysed yet, measures their editing, and updates style/TARGETS.md. Edit the queries freely; per_run = how many new videos per niche per run.",
+  "per_run": 2,
+  "max_seconds": 75,
+  "niches": {
+    "excel": ["excel game shorts", "لعبة في الاكسل", "excel vba game", "excel trick shorts"],
+    "family": ["حماية الاطفال على الانترنت", "online safety for kids parents shorts", "scam awareness shorts"],
+    "horror": ["قصص رعب قصيرة shorts", "horror story shorts animation", "scary story shorts"],
+    "stickman": ["stickman story shorts", "stickman animation shorts"]
+  }
+}
