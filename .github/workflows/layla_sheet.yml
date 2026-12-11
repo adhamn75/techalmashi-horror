@@ -1,0 +1,43 @@
+name: Layla sheet (Animagine, free CPU)
+# Public repo = free runners. Renders the 4 shots of layla/sheet.json with the same model as the episode
+# scenes (one job per shot), then assembles public/layla/sheet/SHEET.png in code. No secrets here.
+on:
+  push:
+    paths: ["layla/sheet.json"]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: layla-sheet, cancel-in-progress: false}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: {shot: [face_front, face_34, front_full, back_full]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip -q install torch --index-url https://download.pytorch.org/whl/cpu
+          pip -q install diffusers transformers accelerate huggingface_hub pillow
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: hf-animagine-xl-4.0}
+      - run: python -u scripts/gen_sheet.py ${{ matrix.shot }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "shot-${{ matrix.shot }}", path: public/layla/sheet/stills/, if-no-files-found: ignore}
+  assemble:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "shot-*", path: public/layla/sheet/stills/, merge-multiple: true}
+      - run: pip -q install opencv-python-headless numpy && python scripts/assemble_sheet.py
+      - run: |
+          git config user.name horror-bot; git config user.email horror-bot@users.noreply.github.com
+          git add public/layla/sheet
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Layla sheet"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((RANDOM % 20 + 5)); done

@@ -1,0 +1,18 @@
+{
+ "_note": "Layla's character sheet, made with the SAME model and the SAME Layla words as the دفتر الجارة scenes (layla/scenes.json), so the sheet and the episodes match. Push to render (Layla sheet workflow); scripts/assemble_sheet.py builds public/layla/sheet/SHEET.png. After looking: set pick (best seed per shot) and chin_y, push again.",
+ "character": "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes",
+ "model": "cagliostrolab/animagine-xl-4.0",
+ "style": "masterpiece, high score, great score, absurdres, anime illustration, clean lines",
+ "neg": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, jpeg artifacts, signature, watermark, username, blurry, nsfw, cute, chibi, white background, outdoors, wall, scenery",
+ "seeds": [
+  11,
+  42
+ ],
+ "out": "public/layla/sheet",
+ "shots": {
+  "face_front": "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, portrait, head and shoulders, looking at viewer, facing the camera, plain flat matte mid-grey studio background, soft even studio lighting, neutral expression, simple background, character reference",
+  "face_34": "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, portrait, head and shoulders, three-quarter view, face turned to the side, looking away, plain flat matte mid-grey studio background, soft even studio lighting, neutral expression, simple background, character reference",
+  "front_full": "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, full body, standing, from front, arms at sides, dark blue jeans, white sneakers, plain flat matte mid-grey studio background, soft even studio lighting, neutral expression, simple background, character reference",
+  "back_full": "1girl, 12 year old child, short black bob haircut, yellow jacket, brown eyes, full body, standing, from behind, back view, arms at sides, dark blue jeans, white sneakers, plain flat matte mid-grey studio background, soft even studio lighting, neutral expression, simple background, character reference"
+ }
+}

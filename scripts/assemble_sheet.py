@@ -38,10 +38,13 @@ def fit(img, w, h):
     return cv2.resize(img, (int(img.shape[1] * s), int(img.shape[0] * s)), interpolation=cv2.INTER_AREA), s
 
 
-for ep, cfg in spec["episodes"].items():
-    if not ep.startswith("sheet-"):
-        continue
-    d = Path("public/horror") / ep / "stills"
+jobs = [(Path("public/horror") / ep, cfg) for ep, cfg in spec["episodes"].items() if ep.startswith("sheet-")]
+if Path("layla/sheet.json").exists():
+    lc = json.loads(Path("layla/sheet.json").read_text(encoding="utf-8"))
+    jobs.append((Path(lc["out"]), lc))
+for root, cfg in jobs:
+    ep = root.name
+    d = root / "stills"
     ims = {k: load(d, k, cfg) for k in ("face_front", "face_34", "back_full", "front_full")}
     if any(v is None for v in ims.values()):
         print(ep, "waiting for stills:", [k for k, v in ims.items() if v is None]); continue
@@ -77,6 +80,6 @@ for ep, cfg in spec["episodes"].items():
             cell[:top] = GREY                   # grey space above the crop
             cell[top - GAP // 2:top + GAP // 2] = WHITE  # thin white gap at the crop line
         sheet[GAP:base_y, x:x + pw] = cell
-    out = Path("public/horror") / ep / "SHEET.png"
+    out = root / "SHEET.png"
     cv2.imwrite(str(out), sheet)
     print(ep, "->", out, f"crop at {chin:.2f} of the height")
