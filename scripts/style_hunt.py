@@ -23,6 +23,10 @@ def search(q, n=25):
         print("search failed:", q, r.stderr[-400:]); return []
 
 
+TRENDS_P = Path("style/trends.json")
+TRENDS = json.loads(TRENDS_P.read_text(encoding="utf-8")) if TRENDS_P.exists() else {}
+
+
 def analyse(url, vid, niche):
     slug = f"{niche}-{vid}"
     subprocess.run([sys.executable, "scripts/style_lab.py", url, slug, str(CFG.get("max_seconds", 75))])
@@ -46,10 +50,21 @@ else:
                 d = e.get("duration") or 0
                 if e.get("id") and 8 <= d <= 75 and e["id"] not in DONE:
                     pool[e["id"]] = e
-        best = sorted(pool.values(), key=lambda e: e.get("view_count") or 0, reverse=True)[:CFG.get("per_run", 2)]
+        ranked = sorted(pool.values(), key=lambda e: e.get("view_count") or 0, reverse=True)
+        # search results (titles, views, lengths) are kept even when YouTube refuses the download
+        TRENDS[niche] = [{"id": e["id"], "title": e.get("title"), "channel": e.get("channel"), "views": e.get("view_count"),
+                          "seconds": e.get("duration")} for e in ranked[:15]]
+        TRENDS_P.write_text(json.dumps(TRENDS, ensure_ascii=False, indent=1), encoding="utf-8")
+        best = ranked[:CFG.get("per_run", 2)]
         for e in best:
             print(f"[{niche}] {e.get('view_count')} views · {e.get('title')}")
             analyse(f"https://www.youtube.com/shorts/{e['id']}", e["id"], niche)
+
+# video files dropped in style/inbox/<niche>/ are analysed too (no download needed)
+for f in sorted(Path("style/inbox").glob("*/*.mp4")):
+    key = "inbox-" + f.stem
+    if key not in DONE:
+        analyse(str(f), key, f.parent.name)
 
 # TARGETS.md: medians per niche over every analysed video -----------------------------------------
 def med(v):
@@ -63,8 +78,13 @@ for niche in CFG["niches"]:
          for d in DONE.values() if d["niche"] == niche and d.get("ok") and Path(f"style/{d['slug']}/analysis.json").exists()]
     fails = sum(1 for d in DONE.values() if d["niche"] == niche and not d.get("ok"))
     lines.append(f"## {niche} — {len(A)} videos analysed" + (f" ({fails} downloads refused)" if fails else ""))
+    T = TRENDS.get(niche, [])
+    if T:
+        secs = [t["seconds"] for t in T if t.get("seconds")]
+        lines.append(f"- top {len(T)} Shorts found: median length {med(secs)} s")
+        lines += [f"  - {t.get('views') or 0:,} views · {t.get('seconds')} s · {t.get('title')}" for t in T[:8]]
     if not A:
-        lines += ["- nothing yet", ""]; continue
+        lines += ["- editing not measured yet (needs a video file)", ""]; continue
     lines += [
         f"- cuts per 10 s: {med([a['cuts']['per_10s'] for a in A])} · average shot: {med([a['cuts']['avg_shot_s'] for a in A])} s · first cut at: {med([a['cuts']['first_cut_s'] for a in A])} s",
         f"- cuts landing on a word: {med([a['cuts']['cuts_on_a_word_pct'] for a in A])}%",
