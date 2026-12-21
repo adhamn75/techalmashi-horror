@@ -7,29 +7,29 @@ score = English demand / Arabic supply. High score = be first.
 
 | score | idea | EN median views | AR matches | best AR views |
 |---|---|---|---|---|
-| 6143.4 | Dead grandfather 'typing…' in the family WhatsApp group | 191,675 | 10 | 3,020 |
-| 145.2 | Car parking sensor beeps faster, nothing behind | 1,540,910 | 3 | 3,536,715 |
-| 16.2 | Delivery app: the driver 'arrived', the dot is inside the house | 470,699 | 10 | 2,912,596 |
-| 3.8 | Smart speaker answers a question nobody asked: 'he is behind you' | 63,444 | 7 | 2,396,562 |
-| 0.0 | Phone 'erase' tool: the erased stranger comes back closer in every photo | 0 | 1 | 4,660,792 |
-| 0.0 | Someone breathing under my bed (h27, promised) | 16 | 15 | 535,776 |
+| 30919.5 | Dead grandfather 'typing…' in the family WhatsApp group | 1,058,406 | 11 | 3,021 |
+| 159.0 | Car parking sensor beeps faster, nothing behind | 1,691,428 | 3 | 3,546,599 |
+| 127.0 | Phone 'erase' tool: the erased stranger comes back closer in every photo | 1,189,742 | 2 | 4,682,532 |
+| 44.7 | Delivery app: the driver 'arrived', the dot is inside the house | 1,313,456 | 10 | 2,936,263 |
+| 0.1 | Smart speaker answers a question nobody asked: 'he is behind you' | 1,317 | 8 | 2,409,765 |
+| 0.0 | Someone breathing under my bed (h27, promised) | 16 | 15 | 535,803 |
 
 ## family
 
 | score | idea | EN median views | AR matches | best AR views |
 |---|---|---|---|---|
-| 29683.0 | Game 'trust trade': you give first, he vanishes | 29,683 | 0 | 0 |
-| 1404.6 | 'Easy money': receive money in your account and pass it on | 1,413 | 1 | 6 |
-| 308.0 | Kid's smartwatch shares location with anyone | 308 | 0 | 0 |
-| 189.4 | AI 'best friend' app tells the child to keep secrets from parents | 974 | 3 | 1,381 |
-| 15.0 | Scammers call parents with the child's cloned voice | 4,078 | 1 | 270,094 |
+| 16019.0 | Game 'trust trade': you give first, he vanishes | 16,019 | 0 | 0 |
+| 1900.6 | 'Easy money': receive money in your account and pass it on | 1,912 | 1 | 6 |
+| 902.1 | Scammers call parents with the child's cloned voice | 995 | 1 | 103 |
+| 241.2 | Kid's smartwatch shares location with anyone | 310 | 1 | 285 |
+| 189.5 | AI 'best friend' app tells the child to keep secrets from parents | 975 | 3 | 1,382 |
 
 ## excel
 
 | score | idea | EN median views | AR matches | best AR views |
 |---|---|---|---|---|
-| 139.9 | Falling-notes piano game, Excel plays the notes | 167 | 1 | 194 |
-| 122.0 | 3D colour cube that solves itself with formulas | 182,884 | 4 | 374,360 |
-| 4.5 | A real, scannable QR code drawn in cells (ep20, promised) | 39,464 | 9 | 965,762 |
-| 2.4 | Living aquarium: fish swim in cells, you feed them | 207 | 1 | 86,766 |
-| 0.1 | Memory card-matching game in cells | 381 | 9 | 319,282 |
+| 1327.5 | Falling-notes piano game, Excel plays the notes | 1,585 | 1 | 194 |
+| 489.6 | 3D colour cube that solves itself with formulas | 184,611 | 1 | 376,059 |
+| 4.4 | A real, scannable QR code drawn in cells (ep20, promised) | 38,010 | 9 | 966,310 |
+| 2.9 | Living aquarium: fish swim in cells, you feed them | 251 | 1 | 86,937 |
+| 0.0 | Memory card-matching game in cells | 380 | 10 | 875,946 |
